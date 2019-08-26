@@ -1,1 +1,0 @@
-* [GSoD'19 Mattermost: Review and refine in-product text](https://github.com/AninditaBasu/AninditaBasu.github.io/wiki/%5BGSoD'19%5D-Mattermost:-Review-and-refine-in-product-text)
