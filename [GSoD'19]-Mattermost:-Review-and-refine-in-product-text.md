@@ -17,7 +17,8 @@
 
 #### Learning
 
-> ...
+> * Made my first pull request
+> * Learnt how to write in reStructuredText format
 
 #### Resources
 
