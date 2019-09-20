@@ -26,3 +26,8 @@
 > * https://github.com/mattermost/docs
 > * https://docs.mattermost.com/process/documentation-guidelines.html#general-guidelines
 > * https://github.com/mattermost/mattermost-webapp/blob/master/i18n/en.json
+
+##### Meetings
+
+> * Aug 19: Intro, project scope etc.
+> * Sep 19: Inputs for style guide PR
