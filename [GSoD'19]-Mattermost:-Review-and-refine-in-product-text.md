@@ -45,6 +45,7 @@ No proper style guide exists for specifically UI text, although some guidelines 
 ## Learning
 
 * Made my first pull request
+* Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for breaking the entire PR flow)
 * Learnt how to write in reStructuredText format
 
 ## Resources
