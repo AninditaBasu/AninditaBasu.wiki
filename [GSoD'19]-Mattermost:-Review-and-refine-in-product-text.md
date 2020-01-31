@@ -15,7 +15,7 @@ In-product help text, instruction and guidance is a key for ensuring successful 
    2. Action buttons ✔️
    3. Titles ✔️
    4. Help text ⏳
-   5. Tooltips ⏳
+   5. Tooltips ✔️
    6. In-field text
    7. Message text
    8. Labels before UI element
@@ -39,6 +39,7 @@ In-product help text, instruction and guidance is a key for ensuring successful 
 * January 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all. See [Edits to in-product text (titles) ](https://github.com/mattermost/mattermost-webapp/pull/4649).
 * January 30, 2020: Edits were merged.
 * January 31, 2020: Made edits to `defaultMessage` text in `components` affected by PR 4555. See [Edits to defaultMessage in components](https://github.com/mattermost/mattermost-webapp/pull/4802).
+* January 31, 2020: Proposed edits to the text of tooltips. See [Review and refine tooltips text](https://github.com/mattermost/mattermost-webapp/pull/4803).
 
 ## Challenges
 
@@ -48,7 +49,7 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 
 * Learnt how to write in reStructuredText format* 
 * Made my first pull request
-* Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for making a misake)
+* Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for making a mistake)
 * Became more comfortable with forks and branches
 
 ## Resources
