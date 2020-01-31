@@ -38,6 +38,7 @@ In-product help text, instruction and guidance is a key for ensuring successful 
 * January 7, 2020: Edits were merged.
 * January 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all. See [Edits to in-product text (titles) ](https://github.com/mattermost/mattermost-webapp/pull/4649).
 * January 30, 2020: Edits were merged.
+* January 31, 2020: Made edits to `defaultMessage` text in `components` affected by PR 4555. See [Edits to defaultMessage in components](https://github.com/mattermost/mattermost-webapp/pull/4802).
 
 ## Challenges
 
@@ -45,9 +46,9 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 
 ## Learning
 
+* Learnt how to write in reStructuredText format* 
 * Made my first pull request
-* Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for breaking the entire PR flow)
-* Learnt how to write in reStructuredText format
+* Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for making a misake)
 * Became more comfortable with forks and branches
 
 ## Resources
