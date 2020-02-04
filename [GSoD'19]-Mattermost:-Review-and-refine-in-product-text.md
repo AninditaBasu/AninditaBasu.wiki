@@ -40,6 +40,7 @@ In-product help text, instruction and guidance is a key for ensuring successful 
 * January 30, 2020: Edits were merged.
 * January 31, 2020: Made edits to `defaultMessage` text in `components` affected by PR 4555. See [Edits to defaultMessage in components](https://github.com/mattermost/mattermost-webapp/pull/4802).
 * January 31, 2020: Proposed edits to the text of tooltips. See [Review and refine tooltips text](https://github.com/mattermost/mattermost-webapp/pull/4803).
+* February 4, 2020: edits to `defaultMessage` text for menus and action buttons merged.
 
 ## Challenges
 
