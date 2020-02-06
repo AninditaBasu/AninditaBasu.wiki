@@ -1,20 +1,25 @@
 # Project Report for Google Season of Docs
 
-[[Mentors|mentors]]
-[[Project brief|project-brief]]
-[[Project plan|project-plan]]
-[[Work summary|work-summary]]
-[[Challenges|challenges]]
-[[Learning|learning]]
-[[Resources|resources]]
-[[Meetings|meetings]]
-[[Timesheet|timesheet]]
+* [Project brief](#project-brief)
+* [Mentors](#mentors)
+* [Project plan](#project-plan)
+* [Work summary](#work-summary)
+* [Challenges](#challenges)
+* [Learning](#learning)
+* [Resources](#resources)
+* [Meetings](#meetings)
+* [Timesheet](#timesheet)
+
+## Project brief
+
+The brief was to review and refine in-product text, which means all of the text that someone will see on the user interface while using Mattermost. Here's a description of the project, taken from the Mattermost forum:
+
+>In-product help text, instruction and guidance is a key for ensuring successful use of features. Join us on our community server https://community.mattermost.com to experience Mattermost and explore where we can improve our in-product text to be concise, useful and meet our goal of designing obvious, fast and forgiving experiences for global users. 
+
+[See all the project ideas(6) proposed by Mattermost](https://forum.mattermost.org/t/google-season-of-docs-2019/7136).
 
 ## Mentors
 Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
-
-## Project brief
-In-product help text, instruction and guidance is a key for ensuring successful use of features. Join us on our community server https://community.mattermost.com to experience Mattermost and explore where we can improve our in-product text to be concise, useful and meet our goal of designing obvious, fast and forgiving experiences for global users. 
 
 ## Project plan
 
@@ -31,6 +36,7 @@ In-product help text, instruction and guidance is a key for ensuring successful 
    8. Labels before UI element
    9. Labels after UI element
    10. Others
+See [plan details](https://developers.google.com/season-of-docs/docs/participants/project-mattermost).
 
 ## Work summary
 
