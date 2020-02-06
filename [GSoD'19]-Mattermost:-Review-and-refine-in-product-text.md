@@ -1,5 +1,15 @@
 # Project Report for Google Season of Docs
 
+[[Mentors|mentors]]
+[[Project brief|project-brief]]
+[[Project plan|project-plan]]
+[[Work summary|work-summary]]
+[[Challenges|challenges]]
+[[Learning|learning]]
+[[Resources|resources]]
+[[Meetings|meetings]]
+[[Timesheet|timesheet]]
+
 ## Mentors
 Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 
@@ -22,7 +32,7 @@ In-product help text, instruction and guidance is a key for ensuring successful 
    9. Labels after UI element
    10. Others
 
-## Summary of work
+## Work summary
 
 * August 26, 2019: Proposed the guidelines for writing and reviewing in-product text. See [[GSoD'19] in-product text guidelines](https://github.com/mattermost/docs/pull/2949).
 * October 17, 2019: Proposed the classification of strings into element groups.
@@ -40,7 +50,8 @@ In-product help text, instruction and guidance is a key for ensuring successful 
 * January 30, 2020: Edits were merged.
 * January 31, 2020: Made edits to `defaultMessage` text in `components` affected by PR 4555. See [Edits to defaultMessage in components](https://github.com/mattermost/mattermost-webapp/pull/4802).
 * January 31, 2020: Proposed edits to the text of tooltips. See [Review and refine tooltips text](https://github.com/mattermost/mattermost-webapp/pull/4803).
-* February 4, 2020: edits to `defaultMessage` text for menus and action buttons merged.
+* February 4, 2020: Edits to `defaultMessage` text for menus and action buttons merged.
+* February 5, 2020: Proposed edits for help text IDs beginning with the letter A. See [Review and refine help text](https://github.com/mattermost/mattermost-webapp/pull/4830).
 
 ## Challenges
 
@@ -51,7 +62,7 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 * Learnt how to write in reStructuredText format* 
 * Made my first pull request
 * Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for making a mistake)
-* Became more comfortable with forks and branches
+* Became comfortable with forks and branches
 
 ## Resources
 
@@ -60,7 +71,67 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 * https://docs.mattermost.com/process/documentation-guidelines.html#general-guidelines
 * https://github.com/mattermost/mattermost-webapp/blob/master/i18n/en.json
 
-### Meetings
+## Meetings
 
 * Aug 19: Intro, project scope etc.
 * Sep 19: Inputs for style guide PR
+
+## Timesheet
+
+<table>
+  <tr>
+    <th>Task</th>
+    <th>Hours</th>
+  </tr>
+  <tr>
+    <td><i>Create style guide</i></td>
+    <td>20</td>
+  </tr>
+  <tr>
+    <td><i>Classify strings</i></td>
+    <td>40</td>
+  </tr>
+  <tr>
+    <td colspan="2"><i>Review text</i></td>
+  </tr>
+  <tr>
+    <td align="right">Menus</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td align="right">Action buttons</td>
+    <td>3</td>
+  </tr>
+  <tr>
+    <td align="right">Titles</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td align="right">Tooltips</td>
+    <td>8</td>
+  </tr>
+  <tr>
+    <td align="right">Help text</td>
+    <td>8 + ...</td>
+  </tr>
+  <tr>
+    <td align="right">In-field text</td>
+    <td>...</td>
+  </tr>
+  <tr>
+    <td align="right">Message text</td>
+    <td>...</td>
+  </tr>
+  <tr>
+    <td align="right">Labels</td>
+    <td>...</td>
+  </tr>
+  <tr>
+    <td align="right">Others</td>
+    <td>...</td>
+  </tr>
+  <tr>
+    <td><i>Total</i></td>
+    <td><i>89 + ...</i></td>
+  </tr>
+</table>
