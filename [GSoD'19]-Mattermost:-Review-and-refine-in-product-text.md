@@ -8,7 +8,7 @@
 * [Learning](#learning)
 * [Resources](#resources)
 * [Meetings](#meetings)
-* [Timesheet](#timesheet)
+<!--* [Timesheet](#timesheet)-->
 
 ## Project brief
 
@@ -79,10 +79,11 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 
 ## Meetings
 
-* Aug 19: Intro, project scope etc.
-* Sep 19: Inputs for style guide PR
+* Aug 19, 2019: Intro, project scope etc.
+* Sep 19, 2019: Inputs for style guide PR
+* Feb 14, 2020: Wrap-up meeting
 
-## Timesheet
+<!--## Timesheet
 
 <table>
   <tr>
@@ -118,26 +119,26 @@ The big challenge was, no proper style guide exists for specifically UI text, al
   </tr>
   <tr>
     <td align="right">Help text</td>
-    <td>8 + ...</td>
+    <td>12...</td>
   </tr>
   <tr>
     <td align="right">In-field text</td>
-    <td>...</td>
+    <td>-</td>
   </tr>
   <tr>
     <td align="right">Message text</td>
-    <td>...</td>
+    <td>-</td>
   </tr>
   <tr>
     <td align="right">Labels</td>
-    <td>...</td>
+    <td>-</td>
   </tr>
   <tr>
     <td align="right">Others</td>
-    <td>...</td>
+    <td>-</td>
   </tr>
   <tr>
     <td><i>Total</i></td>
-    <td><i>89 + ...</i></td>
+    <td><i>93</i></td>
   </tr>
-</table>
+</table>-->
