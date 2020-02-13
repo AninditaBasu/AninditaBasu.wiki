@@ -12,6 +12,7 @@ I worked with Mattermost on their project to review and refine in-product text. 
 * [Mentors](#mentors)
 * [Project plan](#project-plan)
 * [Work summary](#work-summary)
+* [Status at project end](#status-at-project-end)
 * [Challenges](#challenges)
 * [Learning](#learning)
 * [Resources](#resources)
@@ -23,8 +24,6 @@ I worked with Mattermost on their project to review and refine in-product text. 
 The brief was to review and refine in-product text, which means all of the text that someone will see on the user interface while using Mattermost. Here's a description of the project, taken from the Mattermost forum:
 
 >In-product help text, instruction and guidance is a key for ensuring successful use of features. Join us on our community server https://community.mattermost.com to experience Mattermost and explore where we can improve our in-product text to be concise, useful and meet our goal of designing obvious, fast and forgiving experiences for global users. 
-
-[See all the project ideas(6) proposed by Mattermost](https://forum.mattermost.org/t/google-season-of-docs-2019/7136).
 
 ## Mentors
 Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
@@ -44,28 +43,41 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
    8. Labels before UI element
    9. Labels after UI element
    10. Others
-See [plan details](https://developers.google.com/season-of-docs/docs/participants/project-mattermost).
+
+
 
 ## Work summary
 
-* August 26, 2019: Proposed the guidelines for writing and reviewing in-product text. See [[GSoD'19] in-product text guidelines](https://github.com/mattermost/docs/pull/2949).
-* October 17, 2019: Proposed the classification of strings into element groups.
-* November 7, 2019: Classification agreed upon.
+* Aug 26, 2019: Proposed the guidelines for writing and reviewing in-product text.
+* Oct 17, 2019: Proposed the classification of strings into element groups.
+* Nov 7, 2019: Classification agreed upon. <em><strong>---Task 2 of project plan done---</strong></em> 🎉 
+* Dec 18, 2019: Pull request was merged. <em><strong>---Task 1 of project plan done---</strong></em> 🎉 
+* Dec 19, 2019: Proposed some edits to text of menus and action buttons.
+* Jan 7, 2020: Edits were merged.
+* Jan 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all.
+* Jan 30, 2020: Edits were merged.
+* Jan 31, 2020: Made edits to `defaultMessage` text in `components` affected by changes to menus and action buttons.
+* Jan 31, 2020: Proposed edits to the text of tooltips.
+* Feb 4, 2020: Edits to `defaultMessage` text for menus and action buttons merged.
+* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A.
 
-  <em><strong>--------Task 2 of project plan done-----------</strong></em> 🎉 
+## Status at project end
 
-* December 18, 2019: Pull request was merged. Guidelines went up at [User Interface Text Guidelines](https://docs.mattermost.com/process/documentation-UItext-guidelines.html).
+Guidelines for writing user-interface text are live at [Mattermost Documentation: User Interface Text Guidelines](https://docs.mattermost.com/process/documentation-UItext-guidelines.html). Edits to the text of menus, action buttons, and titles are in the codebase of releases `5.19` and `5.20`.
 
-   <em><strong>--------Task 1 of project plan done-----------</strong></em> 🎉 
+- [x] Style guide (https://github.com/mattermost/docs/pull/2949)
+- [x] Classification of strings
+- [ ] Review of strings
+     -  [x] Menus (https://github.com/mattermost/mattermost-webapp/pull/4555 and https://github.com/mattermost/mattermost-webapp/pull/4802)
+     -  [x] Action buttons (https://github.com/mattermost/mattermost-webapp/pull/4555 and https://github.com/mattermost/mattermost-webapp/pull/4802)
+     -  [x] Titles (https://github.com/mattermost/mattermost-webapp/pull/4649)
+     -  [ ] Tooltips: PR in review (https://github.com/mattermost/mattermost-webapp/pull/4803)
+     -  [ ] Help text: One PR is in review (https://github.com/mattermost/mattermost-webapp/pull/4830)
+     -  [ ] In-field text
+     -  [ ] Message text
+     -  [ ] Labels
 
-* December 19, 2019: Proposed some edits to text of menus and action buttons. See [Edits to in-product text (menus and action buttons)](https://github.com/mattermost/mattermost-webapp/pull/4555).
-* January 7, 2020: Edits were merged.
-* January 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all. See [Edits to in-product text (titles) ](https://github.com/mattermost/mattermost-webapp/pull/4649).
-* January 30, 2020: Edits were merged.
-* January 31, 2020: Made edits to `defaultMessage` text in `components` affected by PR 4555. See [Edits to defaultMessage in components](https://github.com/mattermost/mattermost-webapp/pull/4802).
-* January 31, 2020: Proposed edits to the text of tooltips. See [Review and refine tooltips text](https://github.com/mattermost/mattermost-webapp/pull/4803).
-* February 4, 2020: Edits to `defaultMessage` text for menus and action buttons merged.
-* February 5, 2020: Proposed edits for help text IDs beginning with the letter A. See [Review and refine help text](https://github.com/mattermost/mattermost-webapp/pull/4830).
+The remaining work will be taken up by a Mattermost staff; the organisation is also open to additional contributions from me.
 
 ## Challenges
 
@@ -80,6 +92,8 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 
 ## Resources
 
+* [All of the project ideas (6) proposed by Mattermost](https://forum.mattermost.org/t/google-season-of-docs-2019/7136)
+* [Proposed project plan](https://developers.google.com/season-of-docs/docs/participants/project-mattermost)
 * https://github.com/mattermost/mattermost-server
 * https://github.com/mattermost/docs
 * https://docs.mattermost.com/process/documentation-guidelines.html#general-guidelines
