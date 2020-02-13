@@ -1,4 +1,12 @@
-# Project Report for Google Season of Docs
+# Project Report for Google Season of Docs 2019
+
+`Google Season of Docs` is Google's attempt to connect experienced technical writers with open-source software organisations. By doing this, they hope to raise awareness about open source among the technical writing community, and about technical documentation among the open-source community. 2019 was the first year that this project was run. Open-source organisations were asked to share techdoc project ideas. Technical writers were then asked to apply to work on these projects. The organisations then picked the writers they wanted to work with, and the work began 💻 ✍️ 🏃‍♀ 
+
+Projects were expected to be completed within 3 months, largely. A few projects, designated as long-running ones, were for 6 months.
+
+I worked with Mattermost on their project to review and refine in-product text. When we started, we thought it would be a 3-month project but several weeks later, we realised the work we were doing needed more time, so it was converted into a long-running project.
+
+ 📆 `Aug 7, 2019` to `Feb 24, 2020` 
 
 * [Project brief](#project-brief)
 * [Mentors](#mentors)
@@ -65,9 +73,9 @@ The big challenge was, no proper style guide exists for specifically UI text, al
 
 ## Learning
 
-* Learnt how to write in reStructuredText format* 
+* Learnt how to write in reStructuredText format 
 * Made my first pull request
-* Resolved my first merge-conflict (and fully expected thunder and lightning to strike me dead for making a mistake)
+* Resolved my first merge-conflict (and fully expected thunder and lightning ⛈ to strike me dead for making a mistake)
 * Became comfortable with forks and branches
 
 ## Resources
