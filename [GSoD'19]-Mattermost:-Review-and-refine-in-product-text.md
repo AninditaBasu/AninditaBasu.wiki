@@ -8,16 +8,30 @@ I worked with Mattermost on their project to review and refine in-product text. 
 
  📆 `Aug 7, 2019` to `Feb 24, 2020` 
 
-* [Project brief](#project-brief)
-* [Mentors](#mentors)
-* [Project plan](#project-plan)
-* [Work summary](#work-summary)
-* [Status at project end](#status-at-project-end)
-* [Challenges](#challenges)
-* [Learning](#learning)
-* [Resources](#resources)
-* [Meetings](#meetings)
-<!--* [Timesheet](#timesheet)-->
+<hr>
+
+* [The Official Report](#the-official-report)
+    * [Project brief](#project-brief)
+    * [Mentors](#mentors)
+    * [Project plan](#project-plan)
+    * [Work summary](#work-summary)
+    * [Status at project end](#status-at-project-end)
+    * [Challenges](#challenges)
+    * [Learning](#learning)
+    * [Resources](#resources)
+    * [Meetings](#meetings)
+    <!--* [Timesheet](#timesheet)-->
+* [The Real Report](#the-real-report)
+    * [Project selection](#project-selection)
+    * [Acceptance](#acceptance)
+    * [Working with Mattermost](#working-with-mattermost)
+    * [Conclusion](#conclusion)
+
+<hr>
+
+# The Official Report
+
+Or, what I am going to submit to Google :wink:
 
 ## Project brief
 
@@ -30,28 +44,26 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 
 ## Project plan
 
-1. Create a UI-text style guide ✔️ 
-2. Classify the strings into UI element groups ✔️
+1. Create a UI-text style guide
+2. Classify the strings into UI element groups
+   * Menus
+   * Action buttons
+   * Titles
+   * Help text
+   * Tooltips
+   * In-field text
+   * Message text
+   * Labels before UI element
+   * Labels after UI element
+   * Others
 3. Review and refine the strings 
-   1. Menus ✔️
-   2. Action buttons ✔️
-   3. Titles ✔️
-   4. Help text ⏳
-   5. Tooltips ✔️
-   6. In-field text
-   7. Message text
-   8. Labels before UI element
-   9. Labels after UI element
-   10. Others
-
-
 
 ## Work summary
 
 * Aug 26, 2019: Proposed the guidelines for writing and reviewing in-product text.
 * Oct 17, 2019: Proposed the classification of strings into element groups.
-* Nov 7, 2019: Classification agreed upon. <em><strong>---Task 2 of project plan done---</strong></em> 🎉 
-* Dec 18, 2019: Pull request was merged. <em><strong>---Task 1 of project plan done---</strong></em> 🎉 
+* Nov 7, 2019: Classification agreed upon. ✨ Task 2 of project plan done 
+* Dec 18, 2019: Pull request was merged. ✨ Task 1 of project plan done  
 * Dec 19, 2019: Proposed some edits to text of menus and action buttons.
 * Jan 7, 2020: Edits were merged.
 * Jan 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all.
@@ -59,7 +71,7 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 * Jan 31, 2020: Made edits to `defaultMessage` text in `components` affected by changes to menus and action buttons.
 * Jan 31, 2020: Proposed edits to the text of tooltips.
 * Feb 4, 2020: Edits to `defaultMessage` text for menus and action buttons merged.
-* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A.
+* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A. ⏳ Task 3 of project plan in progress 🚶‍♀ 
 
 ## Status at project end
 
@@ -77,18 +89,18 @@ Guidelines for writing user-interface text are live at [Mattermost Documentation
      -  [ ] Message text
      -  [ ] Labels
 
-The remaining work will be taken up by a Mattermost staff; the organisation is also open to additional contributions from me.
+The remaining work will be taken up by Mattermost staff; the organisation is also open to additional contributions from me.
 
 ## Challenges
 
-The big challenge was, no proper style guide exists for specifically UI text, although some guidelines do occur scattered all over the place. I had to rely mainly on my experience of working with strings and messages all my tech-writing life to come up with these guidelines.
+The big challenge was, even though there are open style guides for writing techdocs (for example, the Microsoft Manual of Style 🐾 ), there isn't any open style guide <em>specifically</em> for UI text. I had to rely mainly on my experience of working with strings and messages all my tech-writing life to come up with these guidelines.
 
 ## Learning
 
 * Learnt how to write in reStructuredText format 
 * Made my first pull request
 * Resolved my first merge-conflict (and fully expected thunder and lightning ⛈ to strike me dead for making a mistake)
-* Became comfortable with forks and branches
+* Became comfortable with forks and branches 
 
 ## Resources
 
@@ -164,3 +176,46 @@ The big challenge was, no proper style guide exists for specifically UI text, al
     <td><i>93</i></td>
   </tr>
 </table>-->
+
+<hr>
+
+# The Real Report
+
+Or, what I am going to tell my fellow techwriters :satisfied:
+
+## Project selection
+
+When Google announce GSoD'19, I went over to look at the participating organisations and their projects. There were about 50 orgs, each with at least 2 project ideas 😅 and you could even propose your own project idea to an org. It took me almost a week to read through the project ideas and org expectations, and after I was done, I sat back a wee bit intimidated :confused: How do I whittle down this list to a workable one I asked myself? Here's how:
+
+* Some of the projects went right over my head. 'Too technical; I don't have the smarts', I told myself. 
+* Some projects seemed a bit...ambitious (the timeline was 3 months or, at the most, 6 months, and if the project was to be completed within that timeframe, the org was evidently looking at either a full-time writer - not someone contributing in their free time -  or an exceptionally talented writer - which I am not).
+
+My list now had around 20 orgs. I picked about 10 projects and, during Google's thoughtful `Technical writer exploration phase`, during which writers could discuss projects with the orgs, I pared the list down further.
+
+* Some orgs I felt a disconnect with. It was all a matter or perception (and these things can be totally wrong. I get that), but I felt some orgs were too hidebound and some others were so <em>laissez faire</em> that I couldn't get a sense of who was supposed to be doing what.
+* Some orgs looked fine and dandy, but during discussions I realised their projects aren't something that would enhance my learning in any material way. I'd be doing the same-old-same-old (which is exactly what I was trying to get away from when looking at GSoD'19).
+* Some orgs (and their projects) were fine and dandy all through.
+
+In the end, my list had 3 projects. I applied to all 3 (hedging my bets and all 😀).
+
+## Acceptance
+
+The org that I was the most keen to work on was the one that said Yes.
+
+It was Mattermost.
+
+Why I was keen on them? Their project ideas - they had 5 or 6 - showed they had a well thought-out plan for documentation. I could see they were serious about making their software as easy to use as possible. Also, it was because they're a Slack alternative.
+
+Oh, and did I tell you I hate Slack? No? Well, part of it is me (I hate instant messaging systems as a matter or principle). The major part is because of the Slack UI. I hate the colours. Unreasonable, I know, but those neon colours on the interface (ugh!), coupled with the expectation of immediate response to questions (even though the medium is supposedly asynchronous), has made me a Slack non-fan. (Yes, I know. It's people who make a medium `instant` or `asynchronous`, not the software itself. I am unreasonable that way 😑)
+
+Mattermost is a Slack alternative. It's an <strong>`open core`</strong> Slack alternative (open source FTW!). It can be `self-hosted`, and not <em>just</em> be on some cloud server you have no control over (Slack is just SaaS). Also, Mattermost has soothing cool colours on its UI 😃 (major plus). Googling will give you technical reasons and business reasons for preferring Mattermost to Slack but here, I was going with just my heart.
+
+So, I did a happy dance when they accepted my application 😍 
+
+## Working with Mattermost
+
+Is a breeze. They give you their broad expectations, and then largely leave you alone to do your work, stepping in only if you need something. Exactly the way I'd like all my managers and all my orgs to behave.
+
+## Conclusion
+
+Go for it, techwriters! Go for contributing to open source. You have a real chance of making a difference to product usage, and you also become part of a monetarily sustainable business ecosystem that's more transparent that 🙊 Go for it! 
