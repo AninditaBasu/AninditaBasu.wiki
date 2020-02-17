@@ -193,14 +193,14 @@ Or, what I am going to tell my fellow techwriters :satisfied:
 
 ## Project selection
 
-When Google announce GSoD'19, I went over to look at the participating organisations and their projects. There were about 50 orgs, each with at least 2 project ideas 😅 and you could even propose your own project idea to an org. It took me almost a week to read through the project ideas and org expectations, and after I was done, I sat back a wee bit intimidated :confused: How do I whittle down this list to a workable one, I asked myself. Here's how:
+When Google announced GSoD'19, I went over to look at the participating organisations and their projects. There were about 50 orgs, most with at least 2 project ideas 😅 and you could even propose your own project to an org. It took me almost a week to read through the project ideas and org expectations, and after I was done, I sat back a wee bit intimidated :confused: How do I whittle down this list to a workable one, I asked myself. Here's how:
 
 * Some of the projects went right over my head. 'Too technical; I don't have the smarts', I told myself. 
-* Some projects seemed a bit...ambitious. The timeline was 3 months or, at the most, 6 months, and if the project was to be completed within that time-frame, the org was evidently looking at either a full-time writer - not someone contributing in their free time -  or an exceptionally talented writer - which I am not.
+* Some projects seemed a bit...ambitious. The GSoD timeline was 3 months or, at the most, 6 months, and if the project was to be completed within that time-frame, the org was evidently looking at either a full-time writer (not someone contributing in their free time) or an exceptionally talented writer (which I am not).
 
-My list now had around 20 orgs. I picked about 10 projects and, during Google's thoughtful `Technical writer exploration phase`, during which writers could discuss projects with the orgs, I pared the list down further.
+My list now had around 20 orgs. I picked about 10 projects and, during GSoD's thoughtful `Technical writer exploration phase`, when writers could discuss projects with the orgs, I interacted with the project mentors and pared the list down further. Here's how:
 
-* Some orgs I felt a disconnect with. It was all a matter of perception (and these things can be totally wrong; I get that), but I felt some orgs to be too hidebound and some others so <em>laissez faire</em> that I couldn't get a sense of who was supposed to be doing what.
+* Some orgs I felt a disconnect with. I know it's all a matter of perception (and such things can be totally wrong; I get that), but I felt some orgs to be too hidebound and some others to be too <em>laissez faire</em>.
 * Some orgs looked fine and dandy, but during discussions I realised their projects aren't something that would enhance my learning in any material way. I'd be doing the same-old-same-old (which is exactly what I was trying to get away from when looking at GSoD'19).
 * Some orgs (and their projects) were fine and dandy all through.
 
@@ -212,9 +212,9 @@ The org that I was the most keen to work on was the one that said Yes.
 
 It was Mattermost 🎉 
 
-Why I was keen on them? Their project ideas - they had 6 - showed they had a well thought-out plan for documentation. I could see they were serious about making their software as easy to use as possible. Also, it was because they're a Slack alternative.
+Why I was keen on them? Their project ideas - they had 6 - showed they had a well thought-out plan for documentation. I could see they were serious about making their software as easy to use as possible. Also, because they're a Slack alternative.
 
-Oh, and did I tell you I hate Slack? No? Well, part of it is me (I hate instant messaging systems as a matter or principle). The major part is because of the Slack UI. I hate the colours. Unreasonable, I know, but those neon colours on the interface (ugh!), coupled with the expectation of immediate response to questions (even though the medium is supposedly asynchronous), has made me a Slack non-fan. (Yes, I know. It's people who make a medium `instant` or `asynchronous`, not the software itself. I am unreasonable that way 😑)
+Oh, and did I tell you I hate Slack? No? Well, part of it is me (I hate instant messaging systems as a matter of principle). The major part is because of the Slack UI. I hate the colours. Unreasonable, I know, but those neon colours on the interface, coupled with the expectation of immediate response to questions (even though the medium is supposedly asynchronous), has made me a Slack non-fan. (Yes, I know. It's people who make a medium `instant` or `asynchronous`, not the software itself. I am unreasonable that way 😑)
 
 Mattermost is a Slack alternative. It's an <strong>`open core`</strong> Slack alternative (open source FTW!). It can be `self-hosted`, and not <em>just</em> be on some cloud server you have no control over (Slack is just SaaS). Also, Mattermost has soothing cool colours on its UI 😃 (major plus). Googling will give you technical reasons and business reasons for preferring Mattermost to Slack but here, I was going with just my heart.
 
