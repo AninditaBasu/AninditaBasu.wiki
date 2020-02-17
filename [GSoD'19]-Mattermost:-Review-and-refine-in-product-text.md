@@ -63,7 +63,7 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 * Aug 26, 2019: Proposed the guidelines for writing and reviewing in-product text.
 * Oct 17, 2019: Proposed the classification of strings into element groups.
 * Nov 7, 2019: Classification agreed upon. ✨ <em>Task 2 of project plan done</em> 
-* Dec 18, 2019: Pull request was merged. ✨ <em>Task 1 of project plan done</em>
+* Dec 18, 2019: Pull request for guidelines was merged. ✨ <em>Task 1 of project plan done</em>
 * Dec 19, 2019: Proposed some edits to text of menus and action buttons.
 * Jan 7, 2020: Edits were merged.
 * Jan 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all.
