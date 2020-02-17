@@ -62,8 +62,8 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 
 * Aug 26, 2019: Proposed the guidelines for writing and reviewing in-product text.
 * Oct 17, 2019: Proposed the classification of strings into element groups.
-* Nov 7, 2019: Classification agreed upon. ✨ Task 2 of project plan done 
-* Dec 18, 2019: Pull request was merged. ✨ Task 1 of project plan done  
+* Nov 7, 2019: Classification agreed upon. ✨ <em>Task 2 of project plan done</em> 
+* Dec 18, 2019: Pull request was merged. ✨ <em>Task 1 of project plan done</em>
 * Dec 19, 2019: Proposed some edits to text of menus and action buttons.
 * Jan 7, 2020: Edits were merged.
 * Jan 10, 2020: Proposed some edits to titles of windows, dialog boxes, and all.
@@ -71,12 +71,15 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 * Jan 31, 2020: Made edits to `defaultMessage` text in `components` affected by changes to menus and action buttons.
 * Jan 31, 2020: Proposed edits to the text of tooltips.
 * Feb 4, 2020: Edits to `defaultMessage` text for menus and action buttons merged.
-* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A. ⏳ Task 3 of project plan in progress 🚶‍♀ 
+* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A. ⏳ <em>Task 3 of project plan in progress</em> 🚶‍♀ 
 
 ## Status at project end
 
-Guidelines for writing user-interface text are live at [Mattermost Documentation: User Interface Text Guidelines](https://docs.mattermost.com/process/documentation-UItext-guidelines.html). Edits to the text of menus, action buttons, and titles are in the codebase of releases `5.19` and `5.20`.
+Briefly,
+1.  Guidelines for writing user-interface text are live at [Mattermost Documentation: User Interface Text Guidelines](https://docs.mattermost.com/process/documentation-UItext-guidelines.html). 
+2.  Edits to the text of menus, action buttons, and titles are in the codebase of releases `5.19` and `5.20`.
 
+Details:
 - [x] Style guide (https://github.com/mattermost/docs/pull/2949)
 - [x] Classification of strings
 - [ ] Review of strings
@@ -185,14 +188,14 @@ Or, what I am going to tell my fellow techwriters :satisfied:
 
 ## Project selection
 
-When Google announce GSoD'19, I went over to look at the participating organisations and their projects. There were about 50 orgs, each with at least 2 project ideas 😅 and you could even propose your own project idea to an org. It took me almost a week to read through the project ideas and org expectations, and after I was done, I sat back a wee bit intimidated :confused: How do I whittle down this list to a workable one I asked myself? Here's how:
+When Google announce GSoD'19, I went over to look at the participating organisations and their projects. There were about 50 orgs, each with at least 2 project ideas 😅 and you could even propose your own project idea to an org. It took me almost a week to read through the project ideas and org expectations, and after I was done, I sat back a wee bit intimidated :confused: How do I whittle down this list to a workable one, I asked myself. Here's how:
 
 * Some of the projects went right over my head. 'Too technical; I don't have the smarts', I told myself. 
-* Some projects seemed a bit...ambitious (the timeline was 3 months or, at the most, 6 months, and if the project was to be completed within that timeframe, the org was evidently looking at either a full-time writer - not someone contributing in their free time -  or an exceptionally talented writer - which I am not).
+* Some projects seemed a bit...ambitious. The timeline was 3 months or, at the most, 6 months, and if the project was to be completed within that time-frame, the org was evidently looking at either a full-time writer - not someone contributing in their free time -  or an exceptionally talented writer - which I am not.
 
 My list now had around 20 orgs. I picked about 10 projects and, during Google's thoughtful `Technical writer exploration phase`, during which writers could discuss projects with the orgs, I pared the list down further.
 
-* Some orgs I felt a disconnect with. It was all a matter or perception (and these things can be totally wrong. I get that), but I felt some orgs were too hidebound and some others were so <em>laissez faire</em> that I couldn't get a sense of who was supposed to be doing what.
+* Some orgs I felt a disconnect with. It was all a matter of perception (and these things can be totally wrong; I get that), but I felt some orgs to be too hidebound and some others so <em>laissez faire</em> that I couldn't get a sense of who was supposed to be doing what.
 * Some orgs looked fine and dandy, but during discussions I realised their projects aren't something that would enhance my learning in any material way. I'd be doing the same-old-same-old (which is exactly what I was trying to get away from when looking at GSoD'19).
 * Some orgs (and their projects) were fine and dandy all through.
 
@@ -202,9 +205,9 @@ In the end, my list had 3 projects. I applied to all 3 (hedging my bets and all 
 
 The org that I was the most keen to work on was the one that said Yes.
 
-It was Mattermost.
+It was Mattermost 🎉 
 
-Why I was keen on them? Their project ideas - they had 5 or 6 - showed they had a well thought-out plan for documentation. I could see they were serious about making their software as easy to use as possible. Also, it was because they're a Slack alternative.
+Why I was keen on them? Their project ideas - they had 6 - showed they had a well thought-out plan for documentation. I could see they were serious about making their software as easy to use as possible. Also, it was because they're a Slack alternative.
 
 Oh, and did I tell you I hate Slack? No? Well, part of it is me (I hate instant messaging systems as a matter or principle). The major part is because of the Slack UI. I hate the colours. Unreasonable, I know, but those neon colours on the interface (ugh!), coupled with the expectation of immediate response to questions (even though the medium is supposedly asynchronous), has made me a Slack non-fan. (Yes, I know. It's people who make a medium `instant` or `asynchronous`, not the software itself. I am unreasonable that way 😑)
 
@@ -218,4 +221,4 @@ Is a breeze. They give you their broad expectations, and then largely leave you 
 
 ## Conclusion
 
-Go for it, techwriters! Go for contributing to open source. You have a real chance of making a difference to product usage, and you also become part of a monetarily sustainable business ecosystem that's more transparent that 🙊 Go for it! 
+Go for it, techwriters! Go for contributing to open source. You have a <em>real</em> chance of making a difference to product usage, and you also become part of a monetarily sustainable business ecosystem that's more transparent than, erm, 🙊 You learn things faster than you would have had you been exploring on your own (because now you have a timeline and access to knowledgeable people). Go for it! 
