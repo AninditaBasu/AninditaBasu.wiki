@@ -14,7 +14,8 @@ I worked with Mattermost on their project to review and refine in-product text. 
     * [Project brief](#project-brief)
     * [Mentors](#mentors)
     * [Project plan](#project-plan)
-    * [Work summary](#work-summary)
+    <!--* [Work summary](#work-summary)-->
+    * [Timeline](#timeline)
     * [Status at project end](#status-at-project-end)
     * [Challenges](#challenges)
     * [Learning](#learning)
@@ -58,7 +59,7 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
    * Others
 3. Review and refine the strings 
 
-## Work summary
+<!--## Work summary
 
 * Aug 26, 2019: Proposed the guidelines for writing and reviewing in-product text.
 * Oct 17, 2019: Proposed the classification of strings into element groups.
@@ -71,7 +72,11 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 * Jan 31, 2020: Made edits to `defaultMessage` text in `components` affected by changes to menus and action buttons.
 * Jan 31, 2020: Proposed edits to the text of tooltips.
 * Feb 4, 2020: Edits to `defaultMessage` text for menus and action buttons merged.
-* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A. ⏳ <em>Task 3 of project plan in progress</em> 🚶‍♀ 
+* Feb 5, 2020: Proposed edits for help text IDs beginning with the letter A. ⏳ <em>Task 3 of project plan in progress</em> 🚶‍♀ -->
+
+## Timeline
+
+![timeline of the Mattermost project](https://github.com/AninditaBasu/AninditaBasu.github.io/blob/master/gsod/images/timeline.png)
 
 ## Status at project end
 
