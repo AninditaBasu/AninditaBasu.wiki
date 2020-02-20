@@ -2,7 +2,7 @@
 
 `Google Season of Docs` is Google's attempt to connect experienced technical writers with open-source software organisations. By doing this, they hope to raise awareness about open source among the technical writing community, and about technical documentation among the open-source community. 2019 was the first year that this project was run. Open-source organisations were asked to share techdoc project ideas. Technical writers were then asked to apply to work on these projects. The organisations then picked the writers they wanted to work with, and the work began 💻 ✍️ 🏃‍♀ 
 
-Projects were expected to be completed within 3 months, largely. A few projects, designated as long-running ones, were for 6 months.
+Projects were expected to be completed within 3 months, largely. A few projects, designated as long-running ones, were for 5 months.
 
 I worked with Mattermost on their project to review and refine in-product text. When we started, we thought it would be a 3-month project but several weeks later, we realised the work we were doing needed more time, so it was converted into a long-running project.
 
@@ -196,7 +196,7 @@ Or, what I am going to tell my fellow techwriters :satisfied:
 When Google announced GSoD'19, I went over to look at the participating organisations and their projects. There were about 50 orgs, most with at least 2 project ideas 😅 and you could even propose your own project to an org. It took me almost a week to read through the project ideas and org expectations, and after I was done, I sat back a wee bit intimidated :confused: How do I whittle down this list to a workable one, I asked myself. Here's how:
 
 * Some of the projects went right over my head. 'Too technical; I don't have the smarts', I told myself. 
-* Some projects seemed a bit...ambitious. The GSoD timeline was 3 months or, at the most, 6 months, and if the project was to be completed within that time-frame, the org was evidently looking at either a full-time writer (not someone contributing in their free time) or an exceptionally talented writer (which I am not).
+* Some projects seemed a bit...ambitious. The GSoD timeline was 3 months or, at the most, 5 months, and if the project was to be completed within that time-frame, the org was evidently looking at either a full-time writer (not someone contributing in their free time) or an exceptionally talented writer (which I am not).
 
 My list now had around 20 orgs. I picked about 10 projects and, during GSoD's thoughtful `Technical writer exploration phase`, when writers could discuss projects with the orgs, I interacted with the project mentors and pared the list down further. Here's how:
 
