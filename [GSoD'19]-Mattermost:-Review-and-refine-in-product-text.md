@@ -22,7 +22,7 @@ I worked with Mattermost on their project to review and refine in-product text. 
     * [Resources](#resources)
     * [Meetings](#meetings)
     <!--* [Timesheet](#timesheet)-->
-* [The Real Report](#the-real-report)
+* [The Fun Report](#the-fun-report)
     * [Project selection](#project-selection)
     * [Acceptance](#acceptance)
     * [Working with Mattermost](#working-with-mattermost)
@@ -86,13 +86,13 @@ Briefly,
 
 Details:
 - [x] Style guide (https://github.com/mattermost/docs/pull/2949)
-- [x] Classification of strings
+- [x] Classification of strings (access-restricted GoogleDocs spreadsheet)
 - [ ] Review of strings
      -  [x] Menus (https://github.com/mattermost/mattermost-webapp/pull/4555 and https://github.com/mattermost/mattermost-webapp/pull/4802)
      -  [x] Action buttons (https://github.com/mattermost/mattermost-webapp/pull/4555 and https://github.com/mattermost/mattermost-webapp/pull/4802)
      -  [x] Titles (https://github.com/mattermost/mattermost-webapp/pull/4649)
      -  [ ] Tooltips: PR in review (https://github.com/mattermost/mattermost-webapp/pull/4803)
-     -  [ ] Help text: One PR is in review (https://github.com/mattermost/mattermost-webapp/pull/4830)
+     -  [ ] Help text: PR in review (https://github.com/mattermost/mattermost-webapp/pull/4830)
      -  [ ] In-field text
      -  [ ] Message text
      -  [ ] Labels
@@ -187,7 +187,7 @@ The big challenge was, even though there are open style guides for writing techd
 
 <hr>
 
-# The Real Report
+# The Fun Report
 
 Or, what I am going to tell my fellow techwriters :satisfied:
 
@@ -214,9 +214,9 @@ It was Mattermost 🎉
 
 Why I was keen on them? Their project ideas - they had 6 - showed they had a well thought-out plan for documentation. I could see they were serious about making their software as easy to use as possible. Also, because they're a Slack alternative.
 
-Oh, and did I tell you I hate Slack? No? Well, part of it is me (I hate instant messaging systems as a matter of principle). The major part is because of the Slack UI. I hate the colours. Unreasonable, I know, but those neon colours on the interface, coupled with the expectation of immediate response to questions (even though the medium is supposedly asynchronous), has made me a Slack non-fan. (Yes, I know. It's people who make a medium `instant` or `asynchronous`, not the software itself. I am unreasonable that way 😑)
+Oh, and did I tell you I hate Slack? No? Well, part of it is me (I hate instant messaging systems as a matter of principle). The major part is because of the Slack UI. I hate the colours. Unreasonable, I know, but those neon colours on the interface, coupled with the expectation of immediate response to questions (even though the medium is supposedly asynchronous), has made me a Slack non-fan. (Yes, I know. It's people who make a medium instant or asynchronous, not the software itself. I am unreasonable that way 😑)
 
-Mattermost is a Slack alternative. It's an <strong>`open core`</strong> Slack alternative (open source FTW!). It can be `self-hosted`, and not <em>just</em> be on some cloud server you have no control over (Slack is just SaaS). Also, Mattermost has soothing cool colours on its UI 😃 (major plus). Googling will give you technical reasons and business reasons for preferring Mattermost to Slack but here, I was going with just my heart.
+Mattermost is a Slack alternative. It's an <strong>`open core`</strong> Slack alternative (open source FTW!). It can be <strong>`self-hosted`</strong>, and not <em>just</em> be on some cloud server you have no control over (Slack is just SaaS). Also, Mattermost has soothing cool colours on its UI 😃 (major plus). Googling will give you technical reasons and business reasons for preferring Mattermost to Slack but here, I was going with just my heart.
 
 So, I did a happy dance when they accepted my application 😍 
 
