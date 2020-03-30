@@ -82,7 +82,7 @@ Eric Sethna, Jason Blais, Katie Wiersgalla, Aaron Rothschild
 
 Briefly,
 1.  Guidelines for writing user-interface text are live at [Mattermost Documentation: User Interface Text Guidelines](https://docs.mattermost.com/process/documentation-UItext-guidelines.html). 
-2.  Edits to the text of menus, action buttons, and titles are in the codebase of releases `5.19` and `5.20`.
+2.  Edits to the text of menus, action buttons, and titles are in the codebase of releases [5.19](https://twitter.com/Mattermost/status/1224747150929776645), [5.20](https://twitter.com/Mattermost/status/1232378531004416001), and [5.21](https://twitter.com/Mattermost/status/1240694564630847488)
 
 Details:
 - [x] Style guide (https://github.com/mattermost/docs/pull/2949)
