@@ -91,8 +91,8 @@ Details:
      -  [x] Menus (https://github.com/mattermost/mattermost-webapp/pull/4555 and https://github.com/mattermost/mattermost-webapp/pull/4802)
      -  [x] Action buttons (https://github.com/mattermost/mattermost-webapp/pull/4555 and https://github.com/mattermost/mattermost-webapp/pull/4802)
      -  [x] Titles (https://github.com/mattermost/mattermost-webapp/pull/4649)
-     -  [ ] Tooltips: PR in review (https://github.com/mattermost/mattermost-webapp/pull/4803)
-     -  [ ] Help text: PR in review (https://github.com/mattermost/mattermost-webapp/pull/4830)
+     -  [x] Tooltips: (https://github.com/mattermost/mattermost-webapp/pull/4803)
+     -  [x] Help text: (https://github.com/mattermost/mattermost-webapp/pull/4830)
      -  [ ] In-field text
      -  [ ] Message text
      -  [ ] Labels
