@@ -16,6 +16,14 @@ Details are [here](https://docs.google.com/document/d/1ToZ2OzxHOyQtXB7IpvVHM2bJw
 
 ## The work
 
+Through a hosted GitLab instance, so this PR can't be viewed publicly but here's the link: https://git.archive.org/ia/apidocs/-/merge_requests/27
+
+Tools: Sphinx, ReSructured Text, Markdown, GitLab, Swagger UI, Python
+
+Version 1 of the site:
+
+
+
 ## The result
 
 ### [https://archive.org/services/docs/api/](https://archive.org/services/docs/api/)
