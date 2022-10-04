@@ -30,7 +30,7 @@ Version 1 of the site:
 
 Before:
 
-![archive.org/services/docs/api/](https://drive.google.com/file/d/1WMWvpBlaj0USqdDo9yIEae0UHOmW2DiQ/view?usp=sharing)
+![archive.org web page, earlier](https://drive.google.com/file/d/1WMWvpBlaj0USqdDo9yIEae0UHOmW2DiQ/view)
 
 After:
 
