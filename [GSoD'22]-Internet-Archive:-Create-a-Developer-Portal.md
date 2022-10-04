@@ -28,35 +28,29 @@ Version 1 of the site:
 
 ### [https://archive.org/services/docs/api/](https://archive.org/services/docs/api/)
 
-Before:
-
-![archive.org web page, earlier](https://drive.google.com/file/d/1WMWvpBlaj0USqdDo9yIEae0UHOmW2DiQ/view)
-
-![test](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/images/action.png)
-
-After:
+| Before | After |
+| --- | --- |
+|![archive.org/services/docs/api/](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.org_services_docs_api_.png) | ![archive.org/services/docs/api/](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.org_services_docs_api_after.png) |
 
 ### [https://archive.readme.io/docs](https://archive.readme.io/docs)
 
-Before:
-
-![archive.readme.io/docs](https://drive.google.com/file/d/1xvlMFb756UCAE-cSii8SN5wSx8FkWkm4/view?usp=sharing)
-
-After:
+| Before | After |
+| --- | --- |
+|![archive.readme.io/docs](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.readme.io_docs.png) | Yet to be merged with the main site |
 
 ### [https://archive.org/services/swagger/](https://archive.org/services/swagger/)
 
-Before:
-
-![archive.org/services/swagger](https://drive.google.com/file/d/1RiqdNzMTwJDhGOCovXVnrfec0HXTqd4Z/view?usp=sharing)
+| Before | After |
+| --- | --- |
+| Not present| ![archive.org/services/swagger](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.org_services_swagger_after.png)|
 
 After:
 
 ### [https://openlibrary.org/developers/api](https://openlibrary.org/developers/api)
 
-Before:
-
-![openlibrary.org/developers/api](https://drive.google.com/file/d/165dDXNLI25j2y4JQ3zZJMoTizlnEfRkI/view?usp=sharing)
+| Before | After |
+| --- | --- |
+| ![openlibrary.org/developers/api](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/openlibrary.org_developers_api.png) | Yet to be merged with the main site |
 
 After:
 
