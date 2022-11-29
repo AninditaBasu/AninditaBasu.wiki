@@ -1,3 +1,15 @@
+# ToC
+
+-  [The project](#the-project)
+  -  [Scope](#scope)
+  -  [Success metrics](#success-metrics)
+-  [The work](#the-work)
+  -  [MRs](#mrs)
+  -  [Tools](#tools)
+  -  [Summary of work done](#summary-of-work-done)
+  -  [Results](#results)
+  -  [Metrics](#metrics)
+
 ## The project
 
 Details are [here](https://docs.google.com/document/d/1ToZ2OzxHOyQtXB7IpvVHM2bJw0wed6iwvEwCBgAtJGQ/edit?usp=sharing). Excerpts:
@@ -28,24 +40,26 @@ Sphinx, ReStructured Text, Markdown, GitLab, Swagger UI, Python
 
 ### Summary of work done
 
--  Merged the following 3 sites into one coherent, consistent developer experience: archive.org/services/docs/api/, https://archive.readme.io/docs, and openlibrary.org/developers/api
--  Wrote the JSON schemas and exposed them as try-it-out API sandboxes 
+-  Merged the following 3 sites into one coherent, consistent developer experience: archive.org/services/docs/api/, https://archive.readme.io/docs, and openlibrary.org/developers/api. See the [new developer site](https://archive.org/developers).
+-  Created a Quick start section for faster developer onboarding. See [Quick start](https://archive.org/developers/index-quickstart.html).
+-  Wrote the JSON schemas for the 5 working APIs and exposed them as try-it-out sandboxes. See [Quick start with the APIs](https://archive.org/developers/quick-start-sandbox.html).
+-  Wrote 5 tutorials to help developers get a sense of the resources available to them. See [Tutorials](https://archive.org/developers/index-tutorials.html).
 
 ### Results
 
-### [https://archive.org/services/docs/api/](https://archive.org/services/docs/api/)
+#### [https://archive.org/services/docs/api/](https://archive.org/services/docs/api/)
 
 | Before | After |
 | --- | --- |
 |![archive.org/services/docs/api/](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.org_services_docs_api_.png) | ![archive.org/services/docs/api/](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.org_services_docs_api_after.png) |
 
-### [https://archive.readme.io/docs](https://archive.readme.io/docs)
+#### [https://archive.readme.io/docs](https://archive.readme.io/docs)
 
 | Before | After |
 | --- | --- |
 |![archive.readme.io/docs](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.readme.io_docs.png) | All info audited and relevant info merged with the main site. Sandboxes created for APIs that are not deprecated. |
 
-### [https://openlibrary.org/developers/api](https://openlibrary.org/developers/api)
+#### [https://openlibrary.org/developers/api](https://openlibrary.org/developers/api)
 
 | Before | After |
 | --- | --- |
@@ -54,3 +68,4 @@ Sphinx, ReStructured Text, Markdown, GitLab, Swagger UI, Python
 
 ### Metrics
 
+Awaited
