@@ -1,14 +1,14 @@
 # ToC
 
 -  [The project](#the-project)
-  -  [Scope](#scope)
-  -  [Success metrics](#success-metrics)
+   -  [Scope](#scope)
+   -  [Success metrics](#success-metrics)
 -  [The work](#the-work)
-  -  [MRs](#mrs)
-  -  [Tools](#tools)
-  -  [Summary of work done](#summary-of-work-done)
-  -  [Results](#results)
-  -  [Metrics](#metrics)
+   -  [MRs](#mrs)
+   -  [Tools](#tools)
+   -  [Summary of work done](#summary-of-work-done)
+   -  [Results](#results)
+   -  [Metrics](#metrics)
 
 ## The project
 
