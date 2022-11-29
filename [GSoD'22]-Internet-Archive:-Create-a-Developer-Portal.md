@@ -16,15 +16,22 @@ Details are [here](https://docs.google.com/document/d/1ToZ2OzxHOyQtXB7IpvVHM2bJw
 
 ## The work
 
-Through a hosted GitLab instance, so this PR can't be viewed publicly but here's the link: https://git.archive.org/ia/apidocs/-/merge_requests/27
+### MRs
 
-Tools: Sphinx, ReSructured Text, Markdown, GitLab, Swagger UI, Python
+The files reside on a hosted GitLab instance, so the MRs can't be viewed unless you're added to the list, but here are the links: 
+-  https://git.archive.org/ia/apidocs/-/merge_requests/27
+-  ...
 
-Version 1 of the site:
+### Tools
 
+Sphinx, ReStructured Text, Markdown, GitLab, Swagger UI, Python
 
+### Summary of work done
 
-## The result
+-  Merged the following 3 sites into one coherent, consistent developer experience: archive.org/services/docs/api/, https://archive.readme.io/docs, and openlibrary.org/developers/api
+-  Wrote the JSON schemas and exposed them as try-it-out API sandboxes 
+
+### Results
 
 ### [https://archive.org/services/docs/api/](https://archive.org/services/docs/api/)
 
@@ -36,23 +43,14 @@ Version 1 of the site:
 
 | Before | After |
 | --- | --- |
-|![archive.readme.io/docs](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.readme.io_docs.png) | Yet to be merged with the main site |
-
-### [https://archive.org/services/swagger/](https://archive.org/services/swagger/)
-
-| Before | After |
-| --- | --- |
-| Not present| ![archive.org/services/swagger](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.org_services_swagger_after.png)|
-
-After:
+|![archive.readme.io/docs](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/archive.readme.io_docs.png) | All info audited and relevant info merged with the main site. Sandboxes created for APIs that are not deprecated. |
 
 ### [https://openlibrary.org/developers/api](https://openlibrary.org/developers/api)
 
 | Before | After |
 | --- | --- |
-| ![openlibrary.org/developers/api](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/openlibrary.org_developers_api.png) | Yet to be merged with the main site |
+| ![openlibrary.org/developers/api](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/openlibrary.org_developers_api.png) | All info audited and relevant info merged with the main site. Sandboxes created for APIs that are not deprecated. |
 
-After:
 
 ### Metrics
 
