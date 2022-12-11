@@ -32,7 +32,8 @@ Details are [here](https://docs.google.com/document/d/1ToZ2OzxHOyQtXB7IpvVHM2bJw
 
 The files reside on a hosted GitLab instance, so the MRs can't be viewed unless you're added to the list, but here are the links: 
 -  https://git.archive.org/ia/apidocs/-/merge_requests/27
--  ...
+-  https://git.archive.org/ia/apidocs/-/merge_requests/33
+-  https://git.archive.org/ia/apidocs/-/merge_requests/34
 
 ### Tools
 
@@ -64,7 +65,6 @@ Sphinx, ReStructured Text, Markdown, GitLab, Swagger UI, Python
 | Before | After |
 | --- | --- |
 | ![openlibrary.org/developers/api](https://github.com/AninditaBasu/AninditaBasu/blob/master/gsod/internetArchive/openlibrary.org_developers_api.png) | All info audited and relevant info merged with the main site. Sandboxes created for APIs that are not deprecated. |
-
 
 ### Metrics
 
